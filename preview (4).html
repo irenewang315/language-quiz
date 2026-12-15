@@ -1,0 +1,2408 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>法语应聘面试词汇自主练习</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #385875;
+            --primary-light: #edf3f9;
+            --background: #f4f6f9;
+            --text: #263343;
+            --muted: #64748b;
+            --border: #dce4ed;
+            --success: #237749;
+            --success-light: #edf8f1;
+            --error: #b93838;
+            --error-light: #fff1f1;
+        }
+
+        body {
+            margin: 0;
+            padding: 16px;
+            background: var(--background);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont,
+                "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            direction: ltr;
+        }
+
+        main {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        [lang="ar"],
+        [lang^="ar-"] {
+            direction: rtl;
+            unicode-bidi: isolate;
+            text-align: right;
+        }
+
+        [lang="fr"],
+        [lang="zh-CN"] {
+            direction: ltr;
+        }
+
+        .header {
+            padding: 26px 22px;
+            background: linear-gradient(135deg, #29445e, #587b9d);
+            color: white;
+            border-radius: 18px;
+        }
+
+        .eyebrow {
+            margin: 0 0 8px;
+            font-size: 13px;
+            letter-spacing: 1px;
+            opacity: 0.9;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 25px;
+            line-height: 1.4;
+        }
+
+        .subtitle {
+            margin: 8px 0 0;
+            font-size: 17px;
+            opacity: 0.95;
+        }
+
+        .panel {
+            margin-top: 16px;
+            padding: 20px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+        }
+
+        h2 {
+            margin: 0 0 12px;
+            font-size: 18px;
+        }
+
+        .goal-text {
+            margin: 0;
+        }
+
+        .vocabulary {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .word {
+            padding: 13px;
+            background: var(--primary-light);
+            border-radius: 9px;
+            color: var(--primary);
+            font-weight: bold;
+            overflow-wrap: anywhere;
+        }
+
+        .instruction {
+            color: var(--muted);
+            font-size: 14px;
+            margin: 14px 0 0;
+        }
+
+        .progress-panel {
+            position: sticky;
+            top: 8px;
+            z-index: 10;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .progress-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        progress {
+            display: block;
+            width: 100%;
+            height: 10px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            appearance: none;
+            -webkit-appearance: none;
+            background: #e5eaf0;
+        }
+
+        progress::-webkit-progress-bar {
+            background: #e5eaf0;
+            border-radius: 10px;
+        }
+
+        progress::-webkit-progress-value {
+            background: var(--primary);
+            border-radius: 10px;
+            transition: width 0.2s ease;
+        }
+
+        progress::-moz-progress-bar {
+            background: var(--primary);
+            border-radius: 10px;
+        }
+
+        .round-info {
+            margin: 8px 0 0;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .missing-summary {
+            margin: 10px 0 0;
+            color: var(--error);
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        fieldset.question {
+            min-width: 0;
+            margin: 18px 0 0;
+            padding: 18px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+        }
+
+        .question legend {
+            padding: 0 8px;
+            color: var(--primary);
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .question.missing {
+            border: 2px solid var(--error);
+        }
+
+        .question-type {
+            display: inline-block;
+            padding: 3px 9px;
+            margin-bottom: 10px;
+            background: #f0f3f7;
+            border-radius: 5px;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .question-prompt {
+            margin: 0 0 10px;
+            font-weight: 600;
+        }
+
+        .french-sentence {
+            margin: 0 0 16px;
+            padding: 14px;
+            background: #f5f8fb;
+            border-left: 3px solid var(--primary);
+            border-radius: 0 7px 7px 0;
+            font-size: 17px;
+            line-height: 1.7;
+            white-space: pre-line;
+        }
+
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .option {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            width: 100%;
+            min-height: 56px;
+            padding: 13px;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            cursor: pointer;
+            -webkit-tap-highlight-color: transparent;
+            transition: background 0.15s, border-color 0.15s;
+        }
+
+        .option input {
+            flex-shrink: 0;
+            width: 19px;
+            height: 19px;
+            margin: 0;
+            accent-color: var(--primary);
+            cursor: pointer;
+        }
+
+        .option-text {
+            flex: 1;
+            min-width: 0;
+            overflow-wrap: anywhere;
+        }
+
+        .option-letter {
+            font-weight: bold;
+            margin-right: 7px;
+        }
+
+        .option.selected {
+            border-color: var(--primary);
+            background: var(--primary-light);
+        }
+
+        .option.correct {
+            border-color: var(--success);
+            background: var(--success-light);
+        }
+
+        .option.incorrect {
+            border-color: var(--error);
+            background: var(--error-light);
+        }
+
+        .option.locked,
+        .option.locked input {
+            cursor: default;
+        }
+
+        .option-mark {
+            flex-shrink: 0;
+            max-width: 90px;
+            font-size: 12px;
+            font-weight: bold;
+            text-align: right;
+        }
+
+        .correct .option-mark {
+            color: var(--success);
+        }
+
+        .incorrect .option-mark {
+            color: var(--error);
+        }
+
+        .inline-error {
+            margin: 12px 0 0;
+            padding: 10px 12px;
+            color: var(--error);
+            background: var(--error-light);
+            border-radius: 7px;
+            font-size: 14px;
+        }
+
+        .explanation {
+            margin-top: 17px;
+            padding: 15px;
+            border-radius: 9px;
+            background: #f5f8fb;
+            font-size: 14px;
+        }
+
+        .explanation h3 {
+            font-size: 16px;
+            margin: 0 0 10px;
+        }
+
+        .explanation p {
+            margin: 7px 0;
+            white-space: pre-line;
+        }
+
+        .explanation ul {
+            margin: 8px 0 0;
+            padding-left: 22px;
+        }
+
+        .explanation li {
+            margin: 8px 0;
+        }
+
+        .result-correct {
+            color: var(--success);
+        }
+
+        .result-wrong {
+            color: var(--error);
+        }
+
+        .score-panel {
+            text-align: center;
+        }
+
+        .score-number {
+            color: var(--primary);
+            font-weight: bold;
+            font-size: 44px;
+            line-height: 1.3;
+            margin: 8px 0;
+        }
+
+        .score-message {
+            margin: 8px 0 0;
+        }
+
+        .actions {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin: 22px 0;
+        }
+
+        button {
+            width: 100%;
+            min-height: 50px;
+            padding: 12px 16px;
+            border: none;
+            border-radius: 10px;
+            background: var(--primary);
+            color: white;
+            font: inherit;
+            font-weight: bold;
+            cursor: pointer;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        button.secondary {
+            background: white;
+            border: 1px solid var(--primary);
+            color: var(--primary);
+        }
+
+        button:active {
+            opacity: 0.82;
+        }
+
+        button:focus-visible,
+        input:focus-visible,
+        fieldset:focus-visible {
+            outline: 3px solid #8ca9c5;
+            outline-offset: 3px;
+        }
+
+        footer {
+            padding: 10px 0 20px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        @media (max-width: 380px) {
+            body {
+                padding: 10px;
+            }
+
+            .panel,
+            fieldset.question {
+                padding: 14px;
+            }
+
+            .option {
+                padding: 10px;
+                gap: 8px;
+            }
+
+            .vocabulary {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+
+            .option-mark {
+                max-width: 65px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main id="main">
+
+    <header class="header">
+        <p class="eyebrow">FRANÇAIS · A1-A2 · 法语初级</p>
+        <h1>应聘面试词汇自主练习</h1>
+        <p class="subtitle" lang="fr">
+            Chercher un emploi — L’entretien d’embauche
+        </p>
+    </header>
+
+    <section class="panel" aria-labelledby="goal-title">
+
+        <h2 id="goal-title">学习目标</h2>
+
+        <p class="goal-text">
+            完成本练习后，你能够理解以下四个与应聘面试有关的法语词汇，
+            并在准备求职材料、参加面试、介绍工作经历和询问薪资等情境中
+            正确选用它们，还能够将所学词汇运用到网络求职等新场景中。
+        </p>
+
+        <div class="vocabulary">
+
+            <div class="word" lang="fr">
+                le CV
+            </div>
+
+            <div class="word" lang="fr">
+                l’entretien d’embauche
+            </div>
+
+            <div class="word" lang="fr">
+                l’expérience professionnelle
+            </div>
+
+            <div class="word" lang="fr">
+                le salaire
+            </div>
+
+        </div>
+
+        <p class="instruction">
+            练习说明：共5道四选一单选题，每题1分。
+            第1、2题检查词义理解，第3、4题检查日常情境辨析能力，
+            第5题检查知识迁移能力。
+            请阅读法语例句，选择最符合语境的答案。
+            交卷前可以随时修改选项，交卷后查看中文释义和详细解析。
+        </p>
+
+    </section>
+
+    <section class="panel progress-panel" aria-label="答题进度">
+
+        <div class="progress-header">
+            <span>答题进度</span>
+            <span id="progress-text" aria-live="polite">
+                0 / 5 题
+            </span>
+        </div>
+
+        <progress
+            id="progress-bar"
+            value="0"
+            max="5"
+            aria-label="已完成题目数量">
+        </progress>
+
+        <p class="round-info" id="round-info">
+            首次练习 · 共5题
+        </p>
+
+        <p
+            id="error-message"
+            class="missing-summary"
+            role="alert"
+            hidden>
+        </p>
+
+    </section>
+
+    <section
+        id="score-panel"
+        class="panel score-panel"
+        tabindex="-1"
+        aria-live="polite"
+        hidden>
+
+        <h2>本轮练习成绩</h2>
+
+        <div class="score-number" id="score-number"></div>
+
+        <p class="score-message" id="score-message"></p>
+
+        <p class="instruction">
+            请向下查看每道题的答案、正确依据及各选项辨析。
+        </p>
+
+    </section>
+
+    <form id="quiz-form" novalidate autocomplete="off">
+
+        <div id="questions-container"></div>
+
+        <div class="actions">
+
+            <button id="submit-button" type="submit">
+                提交答案
+            </button>
+
+            <button id="retry-button" type="button" hidden>
+                只练错题
+            </button>
+
+            <button
+                id="reset-button"
+                class="secondary"
+                type="button">
+                全部重做
+            </button>
+
+        </div>
+
+    </form>
+
+    <footer>
+        法语自主学习 · 支持离线使用 · 无需登录 · 不收集个人信息
+    </footer>
+
+    <noscript>
+        本练习需要启用浏览器的 JavaScript 功能才能正常答题。
+    </noscript>
+
+</main>
+
+<script>
+    "use strict";
+
+    /*
+     * 题库设计：
+     *
+     * 第1—2题：词义理解
+     * 第3—4题：日常情境辨析
+     * 第5题：新场景中的知识迁移
+     *
+     * 目标词汇：
+     * le CV：简历
+     * l’entretien d’embauche：求职面试
+     * l’expérience professionnelle：工作经验
+     * le salaire：工资、薪资
+     *
+     * correct 使用从0开始的索引：
+     * 0 = A，1 = B，2 = C，3 = D
+     *
+     * 正确答案顺序：C、A、D、B、C
+     * reasons 中的解析与 options 严格一一对应。
+     */
+
+    const questions = [
+
+        {
+            id: 1,
+
+            type: "词义理解",
+
+            prompt:
+                "阅读下面的法语描述，选择与其含义相符的词汇。",
+
+            sentence:
+                "Je cherche un travail. " +
+                "Je prépare un document avec mes études, " +
+                "mes diplômes et mes anciens emplois.\n\n" +
+                "Comment s’appelle ce document ?",
+
+            options: [
+                "l’expérience professionnelle",
+                "le salaire",
+                "le CV",
+                "l’entretien d’embauche"
+            ],
+
+            correct: 2,
+
+            translation:
+                "我正在找工作。我准备了一份文件，" +
+                "上面写着我的学习经历、文凭和以前的工作经历。\n\n" +
+                "这份文件叫什么？\n" +
+                "简历。",
+
+            basis:
+                "un document 表示“一份文件”，" +
+                "mes études 表示“我的学习经历”，" +
+                "mes diplômes 表示“我的文凭”，" +
+                "mes anciens emplois 表示“我以前的工作”。" +
+                "求职时，用来介绍个人教育背景和工作经历的文件是 le CV，即简历。\n\n" +
+                "CV 是 curriculum vitæ 的缩写。\n\n" +
+                "常用表达：Je prépare mon CV.（我正在准备简历。）",
+
+            reasons: [
+
+                "l’expérience professionnelle 表示工作经验。" +
+                "工作经验可以是简历的一部分，" +
+                "但题目问的是记录这些信息的整份文件，而不是其中的一项内容。",
+
+                "le salaire 表示工资、薪资。" +
+                "它指工作所获得的报酬，不能表示求职文件。",
+
+                "le CV 表示简历。" +
+                "简历通常包含教育背景、文凭和工作经历，" +
+                "符合题目对文件内容和用途的描述。",
+
+                "l’entretien d’embauche 表示求职面试。" +
+                "面试是应聘者与招聘方进行交流的活动，" +
+                "而不是一份书面文件。"
+            ]
+        },
+
+        {
+            id: 2,
+
+            type: "词义理解",
+
+            prompt:
+                "根据下面的法语描述，判断每月获得的1800欧元叫什么。",
+
+            sentence:
+                "Je travaille dans une entreprise. " +
+                "Chaque mois, je reçois 1 800 euros pour mon travail.\n\n" +
+                "Comment appelle-t-on cette somme d’argent ?",
+
+            options: [
+                "le salaire",
+                "le CV",
+                "l’entretien d’embauche",
+                "l’expérience professionnelle"
+            ],
+
+            correct: 0,
+
+            translation:
+                "我在一家企业工作。" +
+                "每个月，我因为工作而获得1800欧元。\n\n" +
+                "这笔钱叫什么？\n" +
+                "工资。",
+
+            basis:
+                "chaque mois 表示“每个月”，" +
+                "recevoir 表示“收到、获得”，" +
+                "pour mon travail 表示“作为我工作的报酬”，" +
+                "une somme d’argent 表示“一笔钱”。" +
+                "员工因工作而定期获得的报酬叫作 le salaire，即工资。\n\n" +
+                "常用表达：Mon salaire est de 1 800 euros par mois. " +
+                "（我的月薪是1800欧元。）",
+
+            reasons: [
+
+                "le salaire 表示工资、薪资。" +
+                "句子中的1800欧元是员工每个月因工作而获得的报酬，" +
+                "因此该选项正确。",
+
+                "le CV 表示简历。" +
+                "简历是介绍个人情况的求职文件，" +
+                "不能表示工作收入。",
+
+                "l’entretien d’embauche 表示求职面试。" +
+                "虽然求职者可以在面试中讨论工资，" +
+                "但面试本身不是员工获得的金钱报酬。",
+
+                "l’expérience professionnelle 表示工作经验。" +
+                "它指通过工作积累的经历和能力，" +
+                "而不是以欧元计算的工作报酬。"
+            ]
+        },
+
+        {
+            id: 3,
+
+            type: "日常情境辨析",
+
+            prompt:
+                "你向一家企业提交了求职申请，并接到了企业的电话。" +
+                "根据下面的对话，判断企业邀请你参加什么活动。",
+
+            sentence:
+                "Au téléphone :\n\n" +
+                "Le responsable : Bonjour ! Nous avons reçu votre CV. " +
+                "Pouvez-vous venir lundi à 10 heures ? " +
+                "Nous voulons vous poser quelques questions " +
+                "avant de choisir un candidat.\n\n" +
+                "Vous avez ______ lundi matin.",
+
+            options: [
+                "un salaire",
+                "un CV",
+                "une expérience professionnelle",
+                "un entretien d’embauche"
+            ],
+
+            correct: 3,
+
+            translation:
+                "在电话中：\n\n" +
+                "负责人：您好！我们已经收到了您的简历。" +
+                "您星期一上午十点可以过来吗？" +
+                "在选择应聘者之前，我们想问您几个问题。\n\n" +
+                "你星期一上午有一场求职面试。",
+
+            basis:
+                "Nous avons reçu votre CV 表示“我们已经收到了您的简历”，" +
+                "poser des questions 表示“提出问题”，" +
+                "choisir un candidat 表示“选择一位应聘者”。" +
+                "企业已经收到简历，并希望与求职者见面，" +
+                "通过提问决定是否录用对方。" +
+                "这种招聘过程中的交流活动就是 un entretien d’embauche。\n\n" +
+                "常用表达：J’ai un entretien d’embauche lundi. " +
+                "（我星期一有一场求职面试。）",
+
+            reasons: [
+
+                "un salaire 表示一份工资。" +
+                "企业此时还在选择应聘者，" +
+                "电话的目的是安排一次见面交流，而不是发放工资。",
+
+                "un CV 表示一份简历。" +
+                "负责人已经明确表示收到了简历，" +
+                "星期一安排的是与求职者见面的活动，而不是准备简历。",
+
+                "une expérience professionnelle 表示一段工作经历。" +
+                "工作经历来自实际工作，" +
+                "而题目中的活动是在企业决定录用人员之前进行的问答交流。",
+
+                "un entretien d’embauche 表示一场求职面试。" +
+                "企业安排了具体时间，并准备向求职者提问，" +
+                "符合招聘面试的情境。"
+            ]
+        },
+
+        {
+            id: 4,
+
+            type: "日常情境辨析",
+
+            prompt:
+                "你正在参加一家企业的面试。" +
+                "根据招聘人员与你的对话，判断你正在介绍哪方面的信息。",
+
+            sentence:
+                "Le recruteur : Avez-vous déjà travaillé ?\n\n" +
+                "Vous : Oui, j’ai travaillé deux ans dans un hôtel " +
+                "et un an dans un restaurant.\n\n" +
+                "De quoi parlez-vous ?",
+
+            options: [
+                "de votre salaire",
+                "de votre expérience professionnelle",
+                "de votre CV",
+                "de votre entretien d’embauche"
+            ],
+
+            correct: 1,
+
+            translation:
+                "招聘人员：您以前工作过吗？\n\n" +
+                "你：是的，我曾经在一家酒店工作两年，" +
+                "还在一家餐厅工作一年。\n\n" +
+                "你正在介绍哪方面的信息？\n" +
+                "你的工作经验。",
+
+            basis:
+                "Avez-vous déjà travaillé ? 表示“您以前工作过吗？”，" +
+                "J’ai travaillé deux ans 表示“我曾经工作两年”。" +
+                "求职者正在说明自己以前工作的地点和时长，" +
+                "这些信息属于 l’expérience professionnelle，即工作经验。\n\n" +
+                "常用表达：J’ai trois ans d’expérience professionnelle. " +
+                "（我有三年的工作经验。）",
+
+            reasons: [
+
+                "de votre salaire 表示“关于你的工资”。" +
+                "对话中的数字表示过去工作的年数，" +
+                "而不是工资金额。",
+
+                "de votre expérience professionnelle 表示" +
+                "“关于你的工作经验”。" +
+                "求职者介绍了自己以前的工作地点及工作时长，" +
+                "直接回答了招聘人员关于工作经历的问题。",
+
+                "de votre CV 表示“关于你的简历”。" +
+                "工作经历虽然可能写在简历上，" +
+                "但对话并没有讨论简历文件本身，" +
+                "而是在口头介绍其中涉及的工作经历。",
+
+                "de votre entretien d’embauche 表示" +
+                "“关于你的求职面试”。" +
+                "面试是这段对话发生的场景，" +
+                "并不是求职者当前介绍的信息内容。"
+            ]
+        },
+
+        {
+            id: 5,
+
+            type: "知识迁移",
+
+            prompt:
+                "你正在通过网络申请一份兼职工作。" +
+                "招聘人员通过电子邮件要求你发送一份PDF文件。" +
+                "阅读邮件，选择最合适的回复。",
+
+            sentence:
+                "Vous cherchez un petit travail sur Internet.\n\n" +
+                "Le responsable vous écrit :\n" +
+                "Bonjour ! Merci pour votre message. " +
+                "Pouvez-vous m’envoyer un fichier PDF " +
+                "avec vos études et vos anciens emplois ?\n\n" +
+                "Quelle réponse choisissez-vous ?",
+
+            options: [
+                "Je voudrais connaître le salaire.",
+                "Je suis disponible pour un entretien d’embauche.",
+                "Bonjour, voici mon CV en PDF.",
+                "J’ai deux ans d’expérience professionnelle."
+            ],
+
+            correct: 2,
+
+            translation:
+                "你正在网上寻找一份兼职工作。\n\n" +
+                "负责人给你写信：\n" +
+                "您好！感谢您的消息。" +
+                "您能给我发送一份包含您的学习经历和以前工作经历的PDF文件吗？\n\n" +
+                "你应该选择哪一句回复？\n" +
+                "您好，这是我的PDF格式简历。",
+
+            basis:
+                "sur Internet 表示“在网上”，" +
+                "envoyer un fichier PDF 表示“发送一份PDF文件”，" +
+                "vos études et vos anciens emplois 表示" +
+                "“您的学习经历和以前的工作经历”。" +
+                "招聘人员要求的是一份能够全面介绍求职者背景的电子文件，" +
+                "因此最合适的回复是 Bonjour, voici mon CV en PDF.\n\n" +
+                "le CV 不仅可以指传统的纸质简历，" +
+                "也可以指电子简历。" +
+                "在网络招聘、电子邮件求职等新场景中，" +
+                "同样可以使用这一词汇。\n\n" +
+                "常用表达：Je vous envoie mon CV par e-mail. " +
+                "（我通过电子邮件向您发送我的简历。）",
+
+            reasons: [
+
+                "Je voudrais connaître le salaire. " +
+                "表示“我想了解薪资”。" +
+                "虽然询问薪资是求职过程中的合理行为，" +
+                "但没有回应招聘人员发送文件的要求。",
+
+                "Je suis disponible pour un entretien d’embauche. " +
+                "表示“我有时间参加求职面试”。" +
+                "招聘人员此时没有邀请求职者面试，" +
+                "而是要求先提供求职材料。",
+
+                "Bonjour, voici mon CV en PDF. " +
+                "表示“您好，这是我的PDF格式简历”。" +
+                "它明确说明提供的是招聘人员所要求的电子简历，" +
+                "因此是最合适的回复。",
+
+                "J’ai deux ans d’expérience professionnelle. " +
+                "表示“我有两年的工作经验”。" +
+                "这句话仅提供一项工作经历信息，" +
+                "没有提供招聘人员要求的包含教育背景和工作经历的完整文件。"
+            ]
+        }
+
+    ];
+
+    const letters = ["A", "B", "C", "D"];
+
+    /*
+     * 本轮练习状态。
+     *
+     * 所有答题数据仅保存在当前网页的运行内存中。
+     * 不使用网络请求、Cookie、本地存储或外部资源。
+     */
+
+    function newRound(items = questions, mode = "initial") {
+
+        return {
+            items: [...items],
+            mode: mode,
+            answers: new Map(),
+            result: null
+        };
+    }
+
+    let state = newRound();
+
+    /*
+     * 核心答题逻辑。
+     *
+     * 实际页面交互和功能自检使用相同的函数。
+     */
+
+    function choose(s, id, index) {
+
+        if (
+            s.result ||
+            !s.items.some(q => q.id === id) ||
+            !Number.isInteger(index) ||
+            index < 0 ||
+            index > 3
+        ) {
+            return false;
+        }
+
+        s.answers.set(id, index);
+
+        return true;
+    }
+
+    function missing(s) {
+
+        return s.items.filter(
+            q => !s.answers.has(q.id)
+        );
+    }
+
+    function submit(s) {
+
+        if (s.result) {
+            return s.result;
+        }
+
+        const unanswered = missing(s);
+
+        if (unanswered.length) {
+
+            return {
+                complete: false,
+                missing: unanswered
+            };
+        }
+
+        const wrong = s.items.filter(
+            q => s.answers.get(q.id) !== q.correct
+        );
+
+        return s.result = {
+            complete: true,
+            score: s.items.length - wrong.length,
+            total: s.items.length,
+            wrong: wrong
+        };
+    }
+
+    function retry(s) {
+
+        return s.result && s.result.wrong.length
+            ? newRound(s.result.wrong, "retry")
+            : null;
+    }
+
+    function reset() {
+
+        return newRound(questions, "reset");
+    }
+
+    // 获取页面元素。
+
+    const form =
+        document.getElementById("quiz-form");
+
+    const container =
+        document.getElementById("questions-container");
+
+    const progressBar =
+        document.getElementById("progress-bar");
+
+    const progressText =
+        document.getElementById("progress-text");
+
+    const roundInfo =
+        document.getElementById("round-info");
+
+    const errorMessage =
+        document.getElementById("error-message");
+
+    const scorePanel =
+        document.getElementById("score-panel");
+
+    const scoreNumber =
+        document.getElementById("score-number");
+
+    const scoreMessage =
+        document.getElementById("score-message");
+
+    const submitButton =
+        document.getElementById("submit-button");
+
+    const retryButton =
+        document.getElementById("retry-button");
+
+    const resetButton =
+        document.getElementById("reset-button");
+
+    let missingWarningActive = false;
+
+    /*
+     * 安全创建文本元素。
+     * 不将题库内容作为HTML代码执行。
+     */
+
+    function createElement(tag, className, text) {
+
+        const element = document.createElement(tag);
+
+        if (className) {
+            element.className = className;
+        }
+
+        if (text !== undefined) {
+            element.textContent = text;
+        }
+
+        return element;
+    }
+
+    /*
+     * 设置文本语言和书写方向。
+     * 阿拉伯语独立使用从右到左排版，
+     * 法语和中文保持从左到右。
+     */
+
+    function setLanguage(element, lang) {
+
+        element.lang = lang;
+
+        element.dir =
+            lang === "ar" || lang.startsWith("ar-")
+                ? "rtl"
+                : "ltr";
+    }
+
+    // 根据用户系统设置决定滚动方式。
+
+    function scrollBehavior() {
+
+        return window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches ? "auto" : "smooth";
+    }
+
+    /*
+     * 定位元素。
+     * 根据顶部进度栏的实际高度计算滚动位置，
+     * 避免手机端固定进度栏遮挡题目。
+     */
+
+    function locateElement(element) {
+
+        const progressPanel = document.querySelector(
+            ".progress-panel"
+        );
+
+        const offset =
+            progressPanel.getBoundingClientRect().height + 24;
+
+        const top =
+            element.getBoundingClientRect().top +
+            window.scrollY -
+            offset;
+
+        element.focus({
+            preventScroll: true
+        });
+
+        window.scrollTo({
+            top: Math.max(0, top),
+            behavior: scrollBehavior()
+        });
+    }
+
+    /*
+     * 更新本轮答题进度。
+     * 改选同一道题不会重复增加已答题数量。
+     */
+
+    function updateProgress() {
+
+        progressBar.max = state.items.length;
+        progressBar.value = state.answers.size;
+
+        progressText.textContent =
+            state.answers.size + " / " +
+            state.items.length + " 题";
+
+        progressBar.setAttribute(
+            "aria-valuetext",
+            "已完成" + state.answers.size +
+            "题，共" + state.items.length + "题"
+        );
+    }
+
+    // 清除所有漏答标记。
+
+    function clearError() {
+
+        errorMessage.hidden = true;
+        errorMessage.textContent = "";
+
+        container.querySelectorAll(".question")
+            .forEach(function (element) {
+
+                element.classList.remove("missing");
+                element.removeAttribute("aria-invalid");
+
+            });
+
+        container.querySelectorAll(".inline-error")
+            .forEach(function (element) {
+
+                element.hidden = true;
+
+            });
+    }
+
+    /*
+     * 显示漏答题号。
+     * 提交时自动定位到第一道漏答题。
+     */
+
+    function showMissingQuestions(unanswered, shouldScroll) {
+
+        clearError();
+
+        if (unanswered.length === 0) {
+
+            missingWarningActive = false;
+            return;
+        }
+
+        missingWarningActive = true;
+
+        const numbers = unanswered.map(function (question) {
+
+            return state.items.findIndex(function (item) {
+
+                return item.id === question.id;
+
+            }) + 1;
+
+        });
+
+        errorMessage.textContent =
+            "尚未作答：第" +
+            numbers.join("、") +
+            "题，请完成后再提交。";
+
+        errorMessage.hidden = false;
+
+        unanswered.forEach(function (question) {
+
+            const fieldset = document.getElementById(
+                "question-" + question.id
+            );
+
+            fieldset.classList.add("missing");
+
+            fieldset.setAttribute(
+                "aria-invalid",
+                "true"
+            );
+
+            fieldset.querySelector(
+                ".inline-error"
+            ).hidden = false;
+
+        });
+
+        if (shouldScroll) {
+
+            const firstMissing = document.getElementById(
+                "question-" + unanswered[0].id
+            );
+
+            locateElement(firstMissing);
+        }
+    }
+
+    // 生成本轮题目及选项。
+
+    function renderQuestions() {
+
+        container.replaceChildren();
+
+        state.items.forEach(function (question, index) {
+
+            const fieldset = createElement(
+                "fieldset",
+                "question"
+            );
+
+            fieldset.id =
+                "question-" + question.id;
+
+            fieldset.tabIndex = -1;
+
+            const legend = createElement(
+                "legend",
+                "",
+                "第 " + (index + 1) + " 题 · 1分"
+            );
+
+            if (state.mode === "retry") {
+
+                legend.textContent +=
+                    "（原第" + question.id + "题）";
+            }
+
+            const type = createElement(
+                "span",
+                "question-type",
+                question.type
+            );
+
+            const prompt = createElement(
+                "p",
+                "question-prompt",
+                question.prompt
+            );
+
+            const sentence = createElement(
+                "p",
+                "french-sentence",
+                question.sentence
+            );
+
+            setLanguage(sentence, "fr");
+
+            sentence.id =
+                "sentence-" + question.id;
+
+            fieldset.setAttribute(
+                "aria-describedby",
+                sentence.id
+            );
+
+            fieldset.append(
+                legend,
+                type,
+                prompt,
+                sentence
+            );
+
+            const optionsContainer = createElement(
+                "div",
+                "options"
+            );
+
+            question.options.forEach(function (option, optionIndex) {
+
+                /*
+                 * 使用label包裹单选按钮及文字。
+                 * 点击整行即可选择对应答案。
+                 */
+
+                const label = createElement(
+                    "label",
+                    "option"
+                );
+
+                const input = document.createElement(
+                    "input"
+                );
+
+                input.type = "radio";
+
+                input.name =
+                    "answer-" + question.id;
+
+                input.value =
+                    String(optionIndex);
+
+                input.id =
+                    "answer-" + question.id +
+                    "-" + optionIndex;
+
+                input.required = true;
+                input.checked = false;
+
+                const optionText = createElement(
+                    "span",
+                    "option-text"
+                );
+
+                const letter = createElement(
+                    "span",
+                    "option-letter",
+                    letters[optionIndex] + "."
+                );
+
+                const frenchText = createElement(
+                    "span",
+                    "",
+                    option
+                );
+
+                setLanguage(frenchText, "fr");
+
+                optionText.append(
+                    letter,
+                    frenchText
+                );
+
+                const mark = createElement(
+                    "span",
+                    "option-mark"
+                );
+
+                mark.hidden = true;
+
+                label.append(
+                    input,
+                    optionText,
+                    mark
+                );
+
+                input.addEventListener("change", function () {
+
+                    const selected = choose(
+                        state,
+                        question.id,
+                        optionIndex
+                    );
+
+                    if (!selected) {
+                        return;
+                    }
+
+                    /*
+                     * 交卷前只显示选中状态，
+                     * 不提前显示正确答案或解析。
+                     */
+
+                    optionsContainer.querySelectorAll(".option")
+                        .forEach(function (item) {
+
+                            item.classList.remove("selected");
+
+                        });
+
+                    label.classList.add("selected");
+
+                    updateProgress();
+
+                    if (missingWarningActive) {
+
+                        showMissingQuestions(
+                            missing(state),
+                            false
+                        );
+                    }
+                });
+
+                optionsContainer.appendChild(label);
+
+            });
+
+            fieldset.appendChild(optionsContainer);
+
+            const inlineError = createElement(
+                "p",
+                "inline-error",
+                "本题尚未作答，请选择一个答案。"
+            );
+
+            inlineError.hidden = true;
+
+            fieldset.appendChild(inlineError);
+
+            const explanation = createElement(
+                "div",
+                "explanation"
+            );
+
+            explanation.id =
+                "explanation-" + question.id;
+
+            explanation.hidden = true;
+
+            fieldset.appendChild(explanation);
+
+            container.appendChild(fieldset);
+
+        });
+    }
+
+    /*
+     * 开启新一轮练习。
+     * 清除旧答案、旧解析、旧成绩及漏答状态。
+     */
+
+    function startRound(newState, shouldScroll) {
+
+        state = newState;
+
+        missingWarningActive = false;
+
+        clearError();
+
+        scorePanel.hidden = true;
+
+        scoreNumber.textContent = "";
+        scoreMessage.textContent = "";
+
+        submitButton.hidden = false;
+        submitButton.disabled = false;
+
+        retryButton.hidden = true;
+        retryButton.textContent = "只练错题";
+
+        resetButton.hidden = false;
+
+        if (state.mode === "retry") {
+
+            roundInfo.textContent =
+                "错题专项练习 · 共" +
+                state.items.length + "题";
+
+        } else if (state.mode === "reset") {
+
+            roundInfo.textContent =
+                "全部重做 · 共" +
+                state.items.length + "题";
+
+        } else {
+
+            roundInfo.textContent =
+                "首次练习 · 共" +
+                state.items.length + "题";
+
+        }
+
+        /*
+         * 重新生成题目节点。
+         * 旧选项状态和旧解析将被彻底移除。
+         */
+
+        renderQuestions();
+
+        updateProgress();
+
+        checkFreshPage();
+
+        if (shouldScroll) {
+
+            window.scrollTo({
+                top: 0,
+                behavior: scrollBehavior()
+            });
+        }
+    }
+
+    // 创建解析中的说明段落。
+
+    function appendExplanationLine(parent, label, value, lang) {
+
+        const paragraph =
+            document.createElement("p");
+
+        const boldLabel = createElement(
+            "strong",
+            "",
+            label
+        );
+
+        const content = createElement(
+            "span",
+            "",
+            value
+        );
+
+        if (lang) {
+
+            setLanguage(content, lang);
+        }
+
+        paragraph.append(
+            boldLabel,
+            content
+        );
+
+        parent.appendChild(paragraph);
+    }
+
+    /*
+     * 交卷后显示单题结果。
+     * 锁定选项，并标记所选答案及正确答案。
+     */
+
+    function showQuestionResult(question) {
+
+        const selectedIndex =
+            state.answers.get(question.id);
+
+        const isCorrect =
+            selectedIndex === question.correct;
+
+        const fieldset = document.getElementById(
+            "question-" + question.id
+        );
+
+        const optionLabels =
+            fieldset.querySelectorAll(".option");
+
+        optionLabels.forEach(function (label, index) {
+
+            const input =
+                label.querySelector("input");
+
+            const mark =
+                label.querySelector(".option-mark");
+
+            input.disabled = true;
+
+            label.classList.remove("selected");
+
+            label.classList.add("locked");
+
+            if (index === question.correct) {
+
+                label.classList.add("correct");
+
+                mark.textContent =
+                    index === selectedIndex
+                        ? "你的选择 · 正确"
+                        : "正确答案";
+
+                mark.hidden = false;
+
+            } else if (index === selectedIndex) {
+
+                label.classList.add("incorrect");
+
+                mark.textContent =
+                    "你的选择 · 错误";
+
+                mark.hidden = false;
+            }
+        });
+
+        const explanation = document.getElementById(
+            "explanation-" + question.id
+        );
+
+        explanation.replaceChildren();
+
+        const resultTitle = createElement(
+
+            "h3",
+
+            isCorrect
+                ? "result-correct"
+                : "result-wrong",
+
+            isCorrect
+                ? "✓ 回答正确 · 1分"
+                : "✗ 回答错误 · 0分"
+        );
+
+        explanation.appendChild(resultTitle);
+
+        appendExplanationLine(
+            explanation,
+            "你的答案：",
+            letters[selectedIndex] + ". " +
+                question.options[selectedIndex],
+            "fr"
+        );
+
+        appendExplanationLine(
+            explanation,
+            "正确答案：",
+            letters[question.correct] + ". " +
+                question.options[question.correct],
+            "fr"
+        );
+
+        appendExplanationLine(
+            explanation,
+            "语境翻译：",
+            question.translation
+        );
+
+        appendExplanationLine(
+            explanation,
+            "正确依据：",
+            question.basis
+        );
+
+        const reasonTitle = createElement(
+            "p",
+            "",
+            "各选项辨析："
+        );
+
+        reasonTitle.style.fontWeight = "bold";
+
+        explanation.appendChild(reasonTitle);
+
+        const reasonList =
+            document.createElement("ul");
+
+        question.reasons.forEach(function (reason, index) {
+
+            const item =
+                document.createElement("li");
+
+            const heading = createElement(
+
+                "strong",
+
+                index === question.correct
+                    ? "result-correct"
+                    : "",
+
+                letters[index] + "项" +
+
+                (
+                    index === question.correct
+                        ? "（正确）："
+                        : "（不合适）："
+                )
+            );
+
+            item.append(
+                heading,
+                document.createTextNode(reason)
+            );
+
+            reasonList.appendChild(item);
+
+        });
+
+        explanation.appendChild(reasonList);
+
+        explanation.hidden = false;
+    }
+
+    /*
+     * 显示本轮练习成绩。
+     * 每道题1分，分母为本轮实际题数。
+     */
+
+    function showScore(result, shouldScroll = true) {
+
+        scoreNumber.textContent =
+            result.score + " / " +
+            result.total + " 分";
+
+        if (result.score === result.total) {
+
+            scoreMessage.textContent =
+                "Bravo ! 本轮全部回答正确。" +
+                "你已经能够在本轮练习涉及的求职情境中" +
+                "正确选用相关法语词汇。";
+
+        } else if (result.score >= result.total * 0.6) {
+
+            scoreMessage.textContent =
+                "Bien joué ! 本轮答对" +
+                result.score + "题，答错" +
+                result.wrong.length + "题。" +
+                "请阅读解析，进一步区分简历、面试、" +
+                "工作经验和薪资的使用情境。";
+
+        } else {
+
+            scoreMessage.textContent =
+                "Courage ! 本轮答对" +
+                result.score + "题，答错" +
+                result.wrong.length + "题。" +
+                "建议结合例句复习词义，" +
+                "注意区分求职文件、招聘活动、工作经历和工作报酬，" +
+                "然后进行错题练习。";
+        }
+
+        scorePanel.hidden = false;
+
+        submitButton.hidden = true;
+        submitButton.disabled = true;
+
+        /*
+         * 全对时隐藏错题按钮；
+         * 存在错题时显示本轮错题数量。
+         */
+
+        retryButton.hidden =
+            result.wrong.length === 0;
+
+        if (result.wrong.length > 0) {
+
+            retryButton.textContent =
+                "只练错题（" +
+                result.wrong.length + "题）";
+        }
+
+        roundInfo.textContent =
+            "本轮已交卷 · 共" +
+            result.total + "题";
+
+        if (shouldScroll) {
+            locateElement(scorePanel);
+        }
+    }
+
+    /*
+     * 处理交卷。
+     * 页面实际交互与自检共同使用此函数。
+     */
+
+    function handleSubmit(shouldScroll = true) {
+
+        if (state.result) {
+            return;
+        }
+
+        const result = submit(state);
+
+        /*
+         * 漏答时不计分、不公布答案。
+         * 保留已选答案，并定位第一道漏答题。
+         */
+
+        if (!result.complete) {
+
+            showMissingQuestions(
+                result.missing,
+                shouldScroll
+            );
+
+            return;
+        }
+
+        missingWarningActive = false;
+
+        clearError();
+
+        state.items.forEach(function (question) {
+
+            showQuestionResult(question);
+
+        });
+
+        showScore(
+            result,
+            shouldScroll
+        );
+    }
+
+    // 提交答案事件。
+
+    form.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        handleSubmit(true);
+    });
+
+    // 只重练上一轮回答错误的题目。
+
+    retryButton.addEventListener("click", function () {
+
+        const retryState = retry(state);
+
+        if (!retryState) {
+            return;
+        }
+
+        /*
+         * 错题重练只计算本轮得分。
+         * 分母为本轮题目数量。
+         * 不累计上一轮成绩。
+         */
+
+        startRound(
+            retryState,
+            true
+        );
+    });
+
+    // 全部重做，恢复完整的5道题。
+
+    resetButton.addEventListener("click", function () {
+
+        startRound(
+            reset(),
+            true
+        );
+    });
+
+    /*
+     * 检查题库结构和正确答案索引。
+     */
+
+    function validateQuestions() {
+
+        const ids = new Set();
+
+        const expectedAnswers = [
+            2, 0, 3, 1, 2
+        ];
+
+        const expectedCorrectTexts = [
+            "le CV",
+            "le salaire",
+            "un entretien d’embauche",
+            "de votre expérience professionnelle",
+            "Bonjour, voici mon CV en PDF."
+        ];
+
+        if (questions.length !== 5) {
+
+            throw new Error(
+                "题库数量错误：应包含5道题。"
+            );
+        }
+
+        questions.forEach(function (question, index) {
+
+            if (
+                ids.has(question.id) ||
+                question.id !== index + 1 ||
+                question.options.length !== 4 ||
+                new Set(question.options).size !== 4 ||
+                question.reasons.length !== 4 ||
+                !Number.isInteger(question.correct) ||
+                question.correct < 0 ||
+                question.correct > 3 ||
+                question.correct !== expectedAnswers[index] ||
+                question.options[question.correct]
+                    !== expectedCorrectTexts[index]
+            ) {
+
+                throw new Error(
+                    "第" + question.id +
+                    "题的题库数据或答案索引存在错误。"
+                );
+            }
+
+            ids.add(question.id);
+
+        });
+    }
+
+    /*
+     * 通用断言函数。
+     * 用于题库和核心交互功能自检。
+     */
+
+    function assert(condition, message) {
+
+        if (!condition) {
+
+            throw new Error(
+                "自检失败：" + message
+            );
+        }
+    }
+
+    /*
+     * 检查新一轮练习的页面状态。
+     * 确保旧选项、旧解析、旧成绩全部清除。
+     */
+
+    function checkFreshPage() {
+
+        assert(
+            container.querySelectorAll(".question").length
+                === state.items.length,
+            "页面题目数量应与本轮题目数量一致"
+        );
+
+        assert(
+            container.querySelectorAll("input:checked").length === 0,
+            "新一轮不得保留旧选项"
+        );
+
+        assert(
+            container.querySelectorAll("input:disabled").length === 0,
+            "新一轮选项应允许正常选择"
+        );
+
+        assert(
+            container.querySelectorAll(
+                ".explanation:not([hidden])"
+            ).length === 0,
+            "新一轮不得显示旧解析"
+        );
+
+        assert(
+            container.querySelectorAll(
+                ".option.correct, .option.incorrect"
+            ).length === 0,
+            "新一轮不得保留旧答案标记"
+        );
+
+        assert(
+            scorePanel.hidden &&
+            scoreNumber.textContent === "" &&
+            scoreMessage.textContent === "",
+            "新一轮不得显示旧成绩"
+        );
+
+        assert(
+            retryButton.hidden &&
+            !submitButton.hidden &&
+            !submitButton.disabled,
+            "新一轮按钮状态应正确"
+        );
+
+        assert(
+            progressBar.value === 0 &&
+            progressBar.max === state.items.length &&
+            state.answers.size === 0,
+            "新一轮进度应从0开始"
+        );
+    }
+
+    /*
+     * 核心功能自检。
+     *
+     * 使用与实际页面相同的答题、交卷、
+     * 错题重练及全部重做函数。
+     *
+     * 自检覆盖：
+     * 1. 漏答；
+     * 2. 全部正确；
+     * 3. 答错后重练；
+     * 4. 全部重做。
+     *
+     * 另检查交卷前改选、交卷后锁定、
+     * 多次错题重练及页面状态清除等情况。
+     *
+     * 自检使用模拟答案，不记录学习者信息。
+     */
+
+    function runSelfTests() {
+
+        /*
+         * 情况一：漏答。
+         */
+
+        let test = newRound();
+
+        choose(
+            test,
+            1,
+            questions[0].correct
+        );
+
+        let result = submit(test);
+
+        assert(
+            result.complete === false,
+            "漏答时不得交卷"
+        );
+
+        assert(
+            result.missing.length === 4,
+            "应检测到4道漏答题"
+        );
+
+        assert(
+            result.missing[0].id === 2,
+            "应首先定位第2题"
+        );
+
+        assert(
+            test.result === null,
+            "漏答时不得生成成绩"
+        );
+
+        assert(
+            test.answers.size === 1,
+            "漏答时应保留已经选择的答案"
+        );
+
+        /*
+         * 额外检查：交卷前允许改选，
+         * 且改选不会重复增加进度。
+         */
+
+        choose(test, 1, 0);
+        choose(test, 1, 2);
+
+        assert(
+            test.answers.get(1) === 2 &&
+            test.answers.size === 1,
+            "改选应覆盖旧选项而不是增加答题数量"
+        );
+
+        /*
+         * 情况二：全部回答正确。
+         */
+
+        test = newRound();
+
+        test.items.forEach(function (question) {
+
+            choose(
+                test,
+                question.id,
+                question.correct
+            );
+
+        });
+
+        result = submit(test);
+
+        assert(
+            result.complete === true &&
+            result.score === 5 &&
+            result.total === 5,
+            "全部正确时应得5/5分"
+        );
+
+        assert(
+            result.wrong.length === 0,
+            "全部正确时错题数量应为0"
+        );
+
+        assert(
+            retry(test) === null,
+            "没有错题时不得开启错题重练"
+        );
+
+        assert(
+            choose(test, 1, 0) === false,
+            "交卷后不得修改答案"
+        );
+
+        /*
+         * 情况三：答错后只练错题。
+         * 模拟第2题和第5题回答错误。
+         */
+
+        test = newRound();
+
+        test.items.forEach(function (question) {
+
+            const selected =
+                question.id === 2 || question.id === 5
+                    ? (question.correct + 1) % 4
+                    : question.correct;
+
+            choose(
+                test,
+                question.id,
+                selected
+            );
+
+        });
+
+        result = submit(test);
+
+        assert(
+            result.score === 3 &&
+            result.total === 5,
+            "答错两题时应得3/5分"
+        );
+
+        assert(
+            result.wrong.length === 2 &&
+            result.wrong[0].id === 2 &&
+            result.wrong[1].id === 5,
+            "应准确识别第2题和第5题为错题"
+        );
+
+        let retryState = retry(test);
+
+        assert(
+            retryState !== null &&
+            retryState.items.length === 2 &&
+            retryState.answers.size === 0 &&
+            retryState.result === null,
+            "错题重练应清除旧答案和旧成绩"
+        );
+
+        retryState.items.forEach(function (question) {
+
+            choose(
+                retryState,
+                question.id,
+                question.correct
+            );
+
+        });
+
+        result = submit(retryState);
+
+        assert(
+            result.score === 2 &&
+            result.total === 2,
+            "错题重练应得2/2分，而不是2/5分"
+        );
+
+        assert(
+            result.wrong.length === 0 &&
+            retry(retryState) === null,
+            "错题重练全部正确后不得继续显示错题按钮"
+        );
+
+        /*
+         * 额外检查：错题重练后仍有错题，
+         * 下一轮只能包含最近一轮的错题。
+         */
+
+        retryState = retry(test);
+
+        choose(
+            retryState,
+            retryState.items[0].id,
+            retryState.items[0].correct
+        );
+
+        choose(
+            retryState,
+            retryState.items[1].id,
+            (retryState.items[1].correct + 1) % 4
+        );
+
+        result = submit(retryState);
+
+        assert(
+            result.score === 1 &&
+            result.total === 2,
+            "本轮两题答对一题时应得1/2分"
+        );
+
+        const secondRetry = retry(retryState);
+
+        assert(
+            secondRetry.items.length === 1 &&
+            secondRetry.items[0].id === 5 &&
+            secondRetry.answers.size === 0 &&
+            secondRetry.result === null,
+            "再次重练时只能保留本轮唯一的错题"
+        );
+
+        /*
+         * 情况四：全部重做。
+         */
+
+        test = reset();
+
+        assert(
+            test.items.length === 5 &&
+            test.answers.size === 0 &&
+            test.result === null &&
+            missing(test).length === 5,
+            "全部重做应恢复5道题并清除所有旧答案和成绩"
+        );
+    }
+
+    /*
+     * 页面交互自检。
+     *
+     * 使用实际页面元素和相同的交卷处理函数，
+     * 检查漏答提示、答案标记、得分显示及重练后的页面状态。
+     *
+     * 自检期间不滚动页面。
+     */
+
+    function runPageTests() {
+
+        function selectOnPage(questionId, optionIndex) {
+
+            const input = document.getElementById(
+                "answer-" + questionId + "-" + optionIndex
+            );
+
+            input.click();
+        }
+
+        // 页面漏答检查。
+
+        startRound(
+            newRound(),
+            false
+        );
+
+        selectOnPage(
+            1,
+            questions[0].correct
+        );
+
+        handleSubmit(false);
+
+        assert(
+            !errorMessage.hidden &&
+            errorMessage.textContent.includes("2、3、4、5"),
+            "漏答时应显示所有未完成题号"
+        );
+
+        assert(
+            document.getElementById("question-2")
+                .classList.contains("missing"),
+            "第一道漏答题应具有定位标记"
+        );
+
+        assert(
+            scorePanel.hidden &&
+            container.querySelectorAll(
+                ".explanation:not([hidden])"
+            ).length === 0,
+            "漏答时不得显示成绩或答案解析"
+        );
+
+        // 页面全对检查。
+
+        startRound(
+            newRound(),
+            false
+        );
+
+        questions.forEach(function (question) {
+
+            selectOnPage(
+                question.id,
+                question.correct
+            );
+
+        });
+
+        handleSubmit(false);
+
+        assert(
+            !scorePanel.hidden &&
+            scoreNumber.textContent === "5 / 5 分",
+            "全对时应显示5/5分"
+        );
+
+        assert(
+            retryButton.hidden,
+            "全对时应隐藏错题按钮"
+        );
+
+        assert(
+            container.querySelectorAll(
+                ".explanation:not([hidden])"
+            ).length === 5,
+            "交卷后应显示全部5道题的解析"
+        );
+
+        assert(
+            container.querySelectorAll(
+                "input:disabled"
+            ).length === 20,
+            "交卷后应锁定所有选项"
+        );
+
+        // 页面答错后重练检查。
+
+        startRound(
+            newRound(),
+            false
+        );
+
+        questions.forEach(function (question) {
+
+            const selected =
+                question.id === 2 || question.id === 5
+                    ? (question.correct + 1) % 4
+                    : question.correct;
+
+            selectOnPage(
+                question.id,
+                selected
+            );
+
+        });
+
+        handleSubmit(false);
+
+        assert(
+            scoreNumber.textContent === "3 / 5 分" &&
+            !retryButton.hidden,
+            "答错两题时应显示3/5分和错题按钮"
+        );
+
+        assert(
+            container.querySelectorAll(
+                ".option.incorrect"
+            ).length === 2,
+            "应标出两道题的错误选择"
+        );
+
+        startRound(
+            retry(state),
+            false
+        );
+
+        assert(
+            state.items.length === 2 &&
+            progressBar.max === 2,
+            "错题重练页面应只显示两道题"
+        );
+
+        state.items.forEach(function (question) {
+
+            selectOnPage(
+                question.id,
+                question.correct
+            );
+
+        });
+
+        handleSubmit(false);
+
+        assert(
+            scoreNumber.textContent === "2 / 2 分" &&
+            retryButton.hidden,
+            "错题重练全对时应显示2/2分并隐藏错题按钮"
+        );
+
+        // 页面全部重做检查。
+
+        startRound(
+            reset(),
+            false
+        );
+
+        assert(
+            state.items.length === 5 &&
+            state.answers.size === 0 &&
+            scorePanel.hidden &&
+            retryButton.hidden,
+            "全部重做应恢复5道题并清除旧页面状态"
+        );
+    }
+
+    /*
+     * 页面初始化。
+     *
+     * 首先检查题库与核心交互逻辑，
+     * 再执行页面自检。
+     * 最后恢复到没有任何模拟答案的首次练习状态。
+     */
+
+    validateQuestions();
+
+    runSelfTests();
+
+    runPageTests();
+
+    startRound(
+        newRound(),
+        false
+    );
+
+</script>
+
+</body>
+</html>
